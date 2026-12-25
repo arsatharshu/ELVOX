@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero text-center">
+  <h1 class="display-5">Clearer communication for electrolarynx users</h1>
+  <p class="lead mx-auto" style="max-width:640px">ELVox AI turns electrolaryngeal speech into text you can check and edit, then speaks it in a standard voice.</p>
+  <a class="btn btn-primary btn-lg" href="/dashboard">Get Started</a>
+</section>
+<h2 class="h4 mt-5">Main features</h2>
+<div class="row g-3">
+{% for t, d in [('Live recognition','Speak into the microphone and watch the text appear.'),('Audio upload','Convert WAV, MP3 and M4A recordings.'),('Edit before speaking','Correct any word before a voice is generated.'),('Many languages','Recognition and standard voices in multiple languages, with optional translation.')] %}
+  <div class="col-md-3"><div class="card p-3 h-100"><h3 class="h6">{{t}}</h3><p class="mb-0 text-muted">{{d}}</p></div></div>
+{% endfor %}
+</div>
+<h2 class="h4 mt-5">How it works</h2>
+<ol><li>Record or upload speech.</li><li>Check the text. Uncertain words are highlighted.</li><li>Choose a voice and play or download the speech.</li></ol>
+<div class="row g-3 mt-2">
+  <div class="col-md-6"><div class="card p-4 h-100"><h2 class="h5">Privacy</h2><p class="mb-0">Audio is processed and stored on this computer. You can delete it at any time. Internet is needed only to download models.</p></div></div>
+  <div class="col-md-6"><div class="card p-4 h-100"><h2 class="h5">Accessibility</h2><p class="mb-0">Large controls, keyboard navigation, clear status messages and adjustable speech speed.</p></div></div>
+</div>
+<p class="text-muted mt-4">ELVox AI is a research prototype, not a clinically validated medical device. Always check the text before relying on it.</p>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block content %}
+<h1 class="h3">Welcome to ELVox AI</h1>
+<div class="row g-3">
+  <div class="col-md-4"><div class="card p-4 h-100"><h2 class="h5">Live Speech Recognition</h2><p>Speak into your microphone.</p><a class="btn btn-primary mt-auto" href="/live">Start live session</a></div></div>
+  <div class="col-md-4"><div class="card p-4 h-100"><h2 class="h5">Recorded Audio Conversion</h2><p>Upload a recording.</p><a class="btn btn-primary mt-auto" href="/upload">Upload audio</a></div></div>
+  <div class="col-md-4"><div class="card p-4 h-100"><h2 class="h5">Total processed</h2><p class="display-4 mb-0" id="total">0</p></div></div>
+</div>
+<h2 class="h5 mt-4">Recent conversions</h2>
+<div class="list-group" id="recent"></div>
+{% endblock %}
+{% block script %}<script src="/static/js/lists.js"></script>{% endblock %}

@@ -1,0 +1,169 @@
+audio_path,speaker_id,transcript,language,sample_rate,recording_type
+audio/SYN001/en_00.wav,SYN001,"Hello, how are you today?",en,16000,synthetic
+audio/SYN001/en_01.wav,SYN001,My name is written on this card.,en,16000,synthetic
+audio/SYN001/en_02.wav,SYN001,"I would like a glass of water, please.",en,16000,synthetic
+audio/SYN001/en_03.wav,SYN001,Please call my family.,en,16000,synthetic
+audio/SYN001/en_04.wav,SYN001,I need to see a doctor.,en,16000,synthetic
+audio/SYN001/en_05.wav,SYN001,Where is the nearest bus stop?,en,16000,synthetic
+audio/SYN001/en_06.wav,SYN001,Thank you very much for your help.,en,16000,synthetic
+audio/SYN001/en_07.wav,SYN001,Can you repeat that more slowly?,en,16000,synthetic
+audio/SYN001/en_08.wav,SYN001,I use an electrolarynx to speak.,en,16000,synthetic
+audio/SYN001/en_09.wav,SYN001,The meeting starts at ten o'clock.,en,16000,synthetic
+audio/SYN001/en_10.wav,SYN001,I am feeling much better now.,en,16000,synthetic
+audio/SYN001/en_11.wav,SYN001,What time does the shop close?,en,16000,synthetic
+audio/SYN002/en_00.wav,SYN002,"Hello, how are you today?",en,16000,synthetic
+audio/SYN002/en_01.wav,SYN002,My name is written on this card.,en,16000,synthetic
+audio/SYN002/en_02.wav,SYN002,"I would like a glass of water, please.",en,16000,synthetic
+audio/SYN002/en_03.wav,SYN002,Please call my family.,en,16000,synthetic
+audio/SYN002/en_04.wav,SYN002,I need to see a doctor.,en,16000,synthetic
+audio/SYN002/en_05.wav,SYN002,Where is the nearest bus stop?,en,16000,synthetic
+audio/SYN002/en_06.wav,SYN002,Thank you very much for your help.,en,16000,synthetic
+audio/SYN002/en_07.wav,SYN002,Can you repeat that more slowly?,en,16000,synthetic
+audio/SYN002/en_08.wav,SYN002,I use an electrolarynx to speak.,en,16000,synthetic
+audio/SYN002/en_09.wav,SYN002,The meeting starts at ten o'clock.,en,16000,synthetic
+audio/SYN002/en_10.wav,SYN002,I am feeling much better now.,en,16000,synthetic
+audio/SYN002/en_11.wav,SYN002,What time does the shop close?,en,16000,synthetic
+audio/SYN003/en_00.wav,SYN003,"Hello, how are you today?",en,16000,synthetic
+audio/SYN003/en_01.wav,SYN003,My name is written on this card.,en,16000,synthetic
+audio/SYN003/en_02.wav,SYN003,"I would like a glass of water, please.",en,16000,synthetic
+audio/SYN003/en_03.wav,SYN003,Please call my family.,en,16000,synthetic
+audio/SYN003/en_04.wav,SYN003,I need to see a doctor.,en,16000,synthetic
+audio/SYN003/en_05.wav,SYN003,Where is the nearest bus stop?,en,16000,synthetic
+audio/SYN003/en_06.wav,SYN003,Thank you very much for your help.,en,16000,synthetic
+audio/SYN003/en_07.wav,SYN003,Can you repeat that more slowly?,en,16000,synthetic
+audio/SYN003/en_08.wav,SYN003,I use an electrolarynx to speak.,en,16000,synthetic
+audio/SYN003/en_09.wav,SYN003,The meeting starts at ten o'clock.,en,16000,synthetic
+audio/SYN003/en_10.wav,SYN003,I am feeling much better now.,en,16000,synthetic
+audio/SYN003/en_11.wav,SYN003,What time does the shop close?,en,16000,synthetic
+audio/SYN001/hi_00.wav,SYN001,"नमस्ते, आप कैसे हैं?",hi,16000,synthetic
+audio/SYN001/hi_01.wav,SYN001,मुझे एक गिलास पानी चाहिए।,hi,16000,synthetic
+audio/SYN001/hi_02.wav,SYN001,कृपया मेरे परिवार को बुलाइए।,hi,16000,synthetic
+audio/SYN001/hi_03.wav,SYN001,मुझे डॉक्टर से मिलना है।,hi,16000,synthetic
+audio/SYN001/hi_04.wav,SYN001,बस स्टॉप कहाँ है?,hi,16000,synthetic
+audio/SYN001/hi_05.wav,SYN001,आपकी मदद के लिए धन्यवाद।,hi,16000,synthetic
+audio/SYN001/hi_06.wav,SYN001,कृपया धीरे बोलिए।,hi,16000,synthetic
+audio/SYN001/hi_07.wav,SYN001,इसकी कीमत कितनी है?,hi,16000,synthetic
+audio/SYN001/hi_08.wav,SYN001,मैं शाम तक घर आ जाऊँगा।,hi,16000,synthetic
+audio/SYN001/hi_09.wav,SYN001,अब मैं बेहतर महसूस कर रहा हूँ।,hi,16000,synthetic
+audio/SYN001/hi_10.wav,SYN001,कृपया बत्ती बंद कर दीजिए।,hi,16000,synthetic
+audio/SYN001/hi_11.wav,SYN001,आज मौसम बहुत अच्छा है।,hi,16000,synthetic
+audio/SYN002/hi_00.wav,SYN002,"नमस्ते, आप कैसे हैं?",hi,16000,synthetic
+audio/SYN002/hi_01.wav,SYN002,मुझे एक गिलास पानी चाहिए।,hi,16000,synthetic
+audio/SYN002/hi_02.wav,SYN002,कृपया मेरे परिवार को बुलाइए।,hi,16000,synthetic
+audio/SYN002/hi_03.wav,SYN002,मुझे डॉक्टर से मिलना है।,hi,16000,synthetic
+audio/SYN002/hi_04.wav,SYN002,बस स्टॉप कहाँ है?,hi,16000,synthetic
+audio/SYN002/hi_05.wav,SYN002,आपकी मदद के लिए धन्यवाद।,hi,16000,synthetic
+audio/SYN002/hi_06.wav,SYN002,कृपया धीरे बोलिए।,hi,16000,synthetic
+audio/SYN002/hi_07.wav,SYN002,इसकी कीमत कितनी है?,hi,16000,synthetic
+audio/SYN002/hi_08.wav,SYN002,मैं शाम तक घर आ जाऊँगा।,hi,16000,synthetic
+audio/SYN002/hi_09.wav,SYN002,अब मैं बेहतर महसूस कर रहा हूँ।,hi,16000,synthetic
+audio/SYN002/hi_10.wav,SYN002,कृपया बत्ती बंद कर दीजिए।,hi,16000,synthetic
+audio/SYN002/hi_11.wav,SYN002,आज मौसम बहुत अच्छा है।,hi,16000,synthetic
+audio/SYN003/hi_00.wav,SYN003,"नमस्ते, आप कैसे हैं?",hi,16000,synthetic
+audio/SYN003/hi_01.wav,SYN003,मुझे एक गिलास पानी चाहिए।,hi,16000,synthetic
+audio/SYN003/hi_02.wav,SYN003,कृपया मेरे परिवार को बुलाइए।,hi,16000,synthetic
+audio/SYN003/hi_03.wav,SYN003,मुझे डॉक्टर से मिलना है।,hi,16000,synthetic
+audio/SYN003/hi_04.wav,SYN003,बस स्टॉप कहाँ है?,hi,16000,synthetic
+audio/SYN003/hi_05.wav,SYN003,आपकी मदद के लिए धन्यवाद।,hi,16000,synthetic
+audio/SYN003/hi_06.wav,SYN003,कृपया धीरे बोलिए।,hi,16000,synthetic
+audio/SYN003/hi_07.wav,SYN003,इसकी कीमत कितनी है?,hi,16000,synthetic
+audio/SYN003/hi_08.wav,SYN003,मैं शाम तक घर आ जाऊँगा।,hi,16000,synthetic
+audio/SYN003/hi_09.wav,SYN003,अब मैं बेहतर महसूस कर रहा हूँ।,hi,16000,synthetic
+audio/SYN003/hi_10.wav,SYN003,कृपया बत्ती बंद कर दीजिए।,hi,16000,synthetic
+audio/SYN003/hi_11.wav,SYN003,आज मौसम बहुत अच्छा है।,hi,16000,synthetic
+audio/SYN001/kn_00.wav,SYN001,"ನಮಸ್ಕಾರ, ನೀವು ಹೇಗಿದ್ದೀರಿ?",kn,16000,synthetic
+audio/SYN001/kn_01.wav,SYN001,ನನಗೆ ಒಂದು ಲೋಟ ನೀರು ಬೇಕು.,kn,16000,synthetic
+audio/SYN001/kn_02.wav,SYN001,ದಯವಿಟ್ಟು ನನ್ನ ಮನೆಯವರನ್ನು ಕರೆಯಿರಿ.,kn,16000,synthetic
+audio/SYN001/kn_03.wav,SYN001,ನಾನು ವೈದ್ಯರನ್ನು ನೋಡಬೇಕು.,kn,16000,synthetic
+audio/SYN001/kn_04.wav,SYN001,ಬಸ್ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?,kn,16000,synthetic
+audio/SYN001/kn_05.wav,SYN001,ನಿಮ್ಮ ಸಹಾಯಕ್ಕೆ ಧನ್ಯವಾದಗಳು.,kn,16000,synthetic
+audio/SYN001/kn_06.wav,SYN001,ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ.,kn,16000,synthetic
+audio/SYN001/kn_07.wav,SYN001,ಇದರ ಬೆಲೆ ಎಷ್ಟು?,kn,16000,synthetic
+audio/SYN001/kn_08.wav,SYN001,ನಾನು ಸಂಜೆ ಮನೆಗೆ ಬರುತ್ತೇನೆ.,kn,16000,synthetic
+audio/SYN001/kn_09.wav,SYN001,ಈಗ ನನಗೆ ಚೆನ್ನಾಗಿದೆ.,kn,16000,synthetic
+audio/SYN001/kn_10.wav,SYN001,ದಯವಿಟ್ಟು ದೀಪ ಆರಿಸಿ.,kn,16000,synthetic
+audio/SYN001/kn_11.wav,SYN001,ಇವತ್ತು ಹವಾಮಾನ ಚೆನ್ನಾಗಿದೆ.,kn,16000,synthetic
+audio/SYN002/kn_00.wav,SYN002,"ನಮಸ್ಕಾರ, ನೀವು ಹೇಗಿದ್ದೀರಿ?",kn,16000,synthetic
+audio/SYN002/kn_01.wav,SYN002,ನನಗೆ ಒಂದು ಲೋಟ ನೀರು ಬೇಕು.,kn,16000,synthetic
+audio/SYN002/kn_02.wav,SYN002,ದಯವಿಟ್ಟು ನನ್ನ ಮನೆಯವರನ್ನು ಕರೆಯಿರಿ.,kn,16000,synthetic
+audio/SYN002/kn_03.wav,SYN002,ನಾನು ವೈದ್ಯರನ್ನು ನೋಡಬೇಕು.,kn,16000,synthetic
+audio/SYN002/kn_04.wav,SYN002,ಬಸ್ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?,kn,16000,synthetic
+audio/SYN002/kn_05.wav,SYN002,ನಿಮ್ಮ ಸಹಾಯಕ್ಕೆ ಧನ್ಯವಾದಗಳು.,kn,16000,synthetic
+audio/SYN002/kn_06.wav,SYN002,ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ.,kn,16000,synthetic
+audio/SYN002/kn_07.wav,SYN002,ಇದರ ಬೆಲೆ ಎಷ್ಟು?,kn,16000,synthetic
+audio/SYN002/kn_08.wav,SYN002,ನಾನು ಸಂಜೆ ಮನೆಗೆ ಬರುತ್ತೇನೆ.,kn,16000,synthetic
+audio/SYN002/kn_09.wav,SYN002,ಈಗ ನನಗೆ ಚೆನ್ನಾಗಿದೆ.,kn,16000,synthetic
+audio/SYN002/kn_10.wav,SYN002,ದಯವಿಟ್ಟು ದೀಪ ಆರಿಸಿ.,kn,16000,synthetic
+audio/SYN002/kn_11.wav,SYN002,ಇವತ್ತು ಹವಾಮಾನ ಚೆನ್ನಾಗಿದೆ.,kn,16000,synthetic
+audio/SYN003/kn_00.wav,SYN003,"ನಮಸ್ಕಾರ, ನೀವು ಹೇಗಿದ್ದೀರಿ?",kn,16000,synthetic
+audio/SYN003/kn_01.wav,SYN003,ನನಗೆ ಒಂದು ಲೋಟ ನೀರು ಬೇಕು.,kn,16000,synthetic
+audio/SYN003/kn_02.wav,SYN003,ದಯವಿಟ್ಟು ನನ್ನ ಮನೆಯವರನ್ನು ಕರೆಯಿರಿ.,kn,16000,synthetic
+audio/SYN003/kn_03.wav,SYN003,ನಾನು ವೈದ್ಯರನ್ನು ನೋಡಬೇಕು.,kn,16000,synthetic
+audio/SYN003/kn_04.wav,SYN003,ಬಸ್ ನಿಲ್ದಾಣ ಎಲ್ಲಿದೆ?,kn,16000,synthetic
+audio/SYN003/kn_05.wav,SYN003,ನಿಮ್ಮ ಸಹಾಯಕ್ಕೆ ಧನ್ಯವಾದಗಳು.,kn,16000,synthetic
+audio/SYN003/kn_06.wav,SYN003,ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ.,kn,16000,synthetic
+audio/SYN003/kn_07.wav,SYN003,ಇದರ ಬೆಲೆ ಎಷ್ಟು?,kn,16000,synthetic
+audio/SYN003/kn_08.wav,SYN003,ನಾನು ಸಂಜೆ ಮನೆಗೆ ಬರುತ್ತೇನೆ.,kn,16000,synthetic
+audio/SYN003/kn_09.wav,SYN003,ಈಗ ನನಗೆ ಚೆನ್ನಾಗಿದೆ.,kn,16000,synthetic
+audio/SYN003/kn_10.wav,SYN003,ದಯವಿಟ್ಟು ದೀಪ ಆರಿಸಿ.,kn,16000,synthetic
+audio/SYN003/kn_11.wav,SYN003,ಇವತ್ತು ಹವಾಮಾನ ಚೆನ್ನಾಗಿದೆ.,kn,16000,synthetic
+audio/SYN001/ta_00.wav,SYN001,"வணக்கம், நீங்கள் எப்படி இருக்கிறீர்கள்?",ta,16000,synthetic
+audio/SYN001/ta_01.wav,SYN001,எனக்கு ஒரு டம்ளர் தண்ணீர் வேண்டும்.,ta,16000,synthetic
+audio/SYN001/ta_02.wav,SYN001,தயவுசெய்து என் குடும்பத்தை அழையுங்கள்.,ta,16000,synthetic
+audio/SYN001/ta_03.wav,SYN001,நான் மருத்துவரைப் பார்க்க வேண்டும்.,ta,16000,synthetic
+audio/SYN001/ta_04.wav,SYN001,பேருந்து நிறுத்தம் எங்கே உள்ளது?,ta,16000,synthetic
+audio/SYN001/ta_05.wav,SYN001,உங்கள் உதவிக்கு நன்றி.,ta,16000,synthetic
+audio/SYN001/ta_06.wav,SYN001,தயவுசெய்து மெதுவாகப் பேசுங்கள்.,ta,16000,synthetic
+audio/SYN001/ta_07.wav,SYN001,இதன் விலை என்ன?,ta,16000,synthetic
+audio/SYN001/ta_08.wav,SYN001,நான் மாலை வீட்டிற்கு வருவேன்.,ta,16000,synthetic
+audio/SYN001/ta_09.wav,SYN001,இப்போது நான் நலமாக இருக்கிறேன்.,ta,16000,synthetic
+audio/SYN002/ta_00.wav,SYN002,"வணக்கம், நீங்கள் எப்படி இருக்கிறீர்கள்?",ta,16000,synthetic
+audio/SYN002/ta_01.wav,SYN002,எனக்கு ஒரு டம்ளர் தண்ணீர் வேண்டும்.,ta,16000,synthetic
+audio/SYN002/ta_02.wav,SYN002,தயவுசெய்து என் குடும்பத்தை அழையுங்கள்.,ta,16000,synthetic
+audio/SYN002/ta_03.wav,SYN002,நான் மருத்துவரைப் பார்க்க வேண்டும்.,ta,16000,synthetic
+audio/SYN002/ta_04.wav,SYN002,பேருந்து நிறுத்தம் எங்கே உள்ளது?,ta,16000,synthetic
+audio/SYN002/ta_05.wav,SYN002,உங்கள் உதவிக்கு நன்றி.,ta,16000,synthetic
+audio/SYN002/ta_06.wav,SYN002,தயவுசெய்து மெதுவாகப் பேசுங்கள்.,ta,16000,synthetic
+audio/SYN002/ta_07.wav,SYN002,இதன் விலை என்ன?,ta,16000,synthetic
+audio/SYN002/ta_08.wav,SYN002,நான் மாலை வீட்டிற்கு வருவேன்.,ta,16000,synthetic
+audio/SYN002/ta_09.wav,SYN002,இப்போது நான் நலமாக இருக்கிறேன்.,ta,16000,synthetic
+audio/SYN003/ta_00.wav,SYN003,"வணக்கம், நீங்கள் எப்படி இருக்கிறீர்கள்?",ta,16000,synthetic
+audio/SYN003/ta_01.wav,SYN003,எனக்கு ஒரு டம்ளர் தண்ணீர் வேண்டும்.,ta,16000,synthetic
+audio/SYN003/ta_02.wav,SYN003,தயவுசெய்து என் குடும்பத்தை அழையுங்கள்.,ta,16000,synthetic
+audio/SYN003/ta_03.wav,SYN003,நான் மருத்துவரைப் பார்க்க வேண்டும்.,ta,16000,synthetic
+audio/SYN003/ta_04.wav,SYN003,பேருந்து நிறுத்தம் எங்கே உள்ளது?,ta,16000,synthetic
+audio/SYN003/ta_05.wav,SYN003,உங்கள் உதவிக்கு நன்றி.,ta,16000,synthetic
+audio/SYN003/ta_06.wav,SYN003,தயவுசெய்து மெதுவாகப் பேசுங்கள்.,ta,16000,synthetic
+audio/SYN003/ta_07.wav,SYN003,இதன் விலை என்ன?,ta,16000,synthetic
+audio/SYN003/ta_08.wav,SYN003,நான் மாலை வீட்டிற்கு வருவேன்.,ta,16000,synthetic
+audio/SYN003/ta_09.wav,SYN003,இப்போது நான் நலமாக இருக்கிறேன்.,ta,16000,synthetic
+audio/SYN001/es_00.wav,SYN001,"Hola, ¿cómo estás hoy?",es,16000,synthetic
+audio/SYN001/es_01.wav,SYN001,"Quisiera un vaso de agua, por favor.",es,16000,synthetic
+audio/SYN001/es_02.wav,SYN001,"Por favor, llame a mi familia.",es,16000,synthetic
+audio/SYN001/es_03.wav,SYN001,Necesito ver a un médico.,es,16000,synthetic
+audio/SYN001/es_04.wav,SYN001,¿Dónde está la parada de autobús?,es,16000,synthetic
+audio/SYN001/es_05.wav,SYN001,Muchas gracias por su ayuda.,es,16000,synthetic
+audio/SYN001/es_06.wav,SYN001,"Hable más despacio, por favor.",es,16000,synthetic
+audio/SYN001/es_07.wav,SYN001,¿Cuánto cuesta esto?,es,16000,synthetic
+audio/SYN001/es_08.wav,SYN001,Llegaré a casa por la tarde.,es,16000,synthetic
+audio/SYN001/es_09.wav,SYN001,Ahora me siento mucho mejor.,es,16000,synthetic
+audio/SYN002/es_00.wav,SYN002,"Hola, ¿cómo estás hoy?",es,16000,synthetic
+audio/SYN002/es_01.wav,SYN002,"Quisiera un vaso de agua, por favor.",es,16000,synthetic
+audio/SYN002/es_02.wav,SYN002,"Por favor, llame a mi familia.",es,16000,synthetic
+audio/SYN002/es_03.wav,SYN002,Necesito ver a un médico.,es,16000,synthetic
+audio/SYN002/es_04.wav,SYN002,¿Dónde está la parada de autobús?,es,16000,synthetic
+audio/SYN002/es_05.wav,SYN002,Muchas gracias por su ayuda.,es,16000,synthetic
+audio/SYN002/es_06.wav,SYN002,"Hable más despacio, por favor.",es,16000,synthetic
+audio/SYN002/es_07.wav,SYN002,¿Cuánto cuesta esto?,es,16000,synthetic
+audio/SYN002/es_08.wav,SYN002,Llegaré a casa por la tarde.,es,16000,synthetic
+audio/SYN002/es_09.wav,SYN002,Ahora me siento mucho mejor.,es,16000,synthetic
+audio/SYN003/es_00.wav,SYN003,"Hola, ¿cómo estás hoy?",es,16000,synthetic
+audio/SYN003/es_01.wav,SYN003,"Quisiera un vaso de agua, por favor.",es,16000,synthetic
+audio/SYN003/es_02.wav,SYN003,"Por favor, llame a mi familia.",es,16000,synthetic
+audio/SYN003/es_03.wav,SYN003,Necesito ver a un médico.,es,16000,synthetic
+audio/SYN003/es_04.wav,SYN003,¿Dónde está la parada de autobús?,es,16000,synthetic
+audio/SYN003/es_05.wav,SYN003,Muchas gracias por su ayuda.,es,16000,synthetic
+audio/SYN003/es_06.wav,SYN003,"Hable más despacio, por favor.",es,16000,synthetic
+audio/SYN003/es_07.wav,SYN003,¿Cuánto cuesta esto?,es,16000,synthetic
+audio/SYN003/es_08.wav,SYN003,Llegaré a casa por la tarde.,es,16000,synthetic
+audio/SYN003/es_09.wav,SYN003,Ahora me siento mucho mejor.,es,16000,synthetic

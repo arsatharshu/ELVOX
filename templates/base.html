@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ELVox AI</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark" aria-label="Main">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">ELVox <span>AI</span></a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+      {% for url, key, label in [('/dashboard','dashboard','Dashboard'),('/live','live','Live'),('/upload','upload','Upload'),('/voice','voice','Voice'),('/history','history','History'),('/dataset','dataset','My dataset'),('/settings','settings','Settings & privacy')] %}
+        <li class="nav-item"><a class="nav-link {{ 'active' if page==key }}" href="{{url}}">{{label}}</a></li>
+      {% endfor %}
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="container py-4">
+  <div id="alert" class="alert d-none" role="alert" aria-live="polite"></div>
+  {% block content %}{% endblock %}
+</main>
+<script src="/static/vendor/bootstrap.bundle.min.js"></script>
+<script src="/static/js/common.js"></script>
+{% block script %}{% endblock %}
+</body>
+</html>

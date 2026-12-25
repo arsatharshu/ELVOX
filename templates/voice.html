@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% from "macros.html" import voice_panel, translate_panel %}{% block content %}
+<h1 class="h3">AI Voice Generation</h1>
+<div class="card p-4"><label class="form-label fw-semibold" for="text">Text to speak</label><textarea class="form-control" id="text" maxlength="3000"></textarea></div>
+{{ translate_panel(languages) }}
+{{ voice_panel(languages) }}
+{% endblock %}
+{% block script %}<script src="/static/js/voice.js"></script>{% endblock %}

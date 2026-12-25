@@ -1,0 +1,9 @@
+.venv/
+data/
+models/
+__pycache__/
+.pytest_cache/
+dataset/raw_audio/*
+dataset/processed_audio/*
+dataset/metadata/*
+dataset/splits/*/*

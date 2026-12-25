@@ -1,0 +1,10 @@
+Flask>=3.0,<4
+flask-sock>=0.7
+faster-whisper>=1.1,<2
+av>=13,<17
+numpy>=1.26
+scipy>=1.11
+piper-tts>=1.9,<2
+huggingface_hub>=0.23
+jiwer>=3
+pytest>=8

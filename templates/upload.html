@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% from "macros.html" import language_select %}{% block content %}
+<h1 class="h3">Recorded Audio Conversion</h1>
+<form class="card p-4" id="form">
+  <label class="form-label fw-semibold" for="file">Audio file (WAV, MP3 or M4A)</label>
+  <input class="form-control" type="file" id="file" accept=".wav,.mp3,.m4a" required>
+  <audio id="preview" class="mt-3 d-none" controls></audio>
+  <div class="mt-3">{{ language_select('language', languages, auto=True, label='Spoken language') }}</div>
+  <button class="btn btn-primary mt-3" id="go">Convert to text</button>
+  <p class="mt-3 mb-0 d-none" id="busy" role="status"><span class="spinner-border spinner-border-sm"></span> Processing. The first run takes longer while the model loads.</p>
+</form>
+{% endblock %}
+{% block script %}<script src="/static/js/upload.js"></script>{% endblock %}

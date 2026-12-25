@@ -1,0 +1,28 @@
+{% extends "base.html" %}{% from "macros.html" import language_select %}{% block content %}
+<h1 class="h3">Settings and Privacy</h1>
+<div class="card p-4">
+  <h2 class="h5">Consent</h2>
+  <p>Your speech is processed on this computer to produce text and audio. History stays here until you delete it. It is not used to train any model.</p>
+  <div class="form-check"><input class="form-check-input" type="checkbox" id="consent"><label class="form-check-label" for="consent">I agree to this processing.</label></div>
+</div>
+<div class="card p-4 mt-3">
+  <h2 class="h5">Audio and voice</h2>
+  <div class="row g-3">
+    <div class="col-md-6"><label class="form-label fw-semibold" for="microphone">Microphone</label><select class="form-select" id="microphone"><option value="">System default</option></select></div>
+    <div class="col-md-6">{{ language_select('language', languages, auto=True, label='Preferred language') }}</div>
+    <div class="col-md-6"><label class="form-label fw-semibold" for="voice">Preferred voice</label><select class="form-select" id="voice"></select></div>
+    <div class="col-md-6"><label class="form-label fw-semibold" for="speed">Speech speed</label><input class="form-control" type="number" id="speed" min="0.6" max="1.6" step="0.1"></div>
+    <div class="col-md-6"><label class="form-label fw-semibold" for="vad">Speech detection</label><select class="form-select" id="vad"><option value="auto">Automatic</option><option value="silero">Silero only</option><option value="energy">Loudness only</option></select></div>
+  </div>
+  <div class="form-check mt-3"><input class="form-check-input" type="checkbox" id="noise_reduction"><label class="form-check-label" for="noise_reduction">Noise reduction (test it: it can help or hurt electrolarynx speech)</label></div>
+  <div class="form-check"><input class="form-check-input" type="checkbox" id="translation_enabled"><label class="form-check-label" for="translation_enabled">Enable translation</label></div>
+  <div class="form-check"><input class="form-check-input" type="checkbox" id="keep_audio"><label class="form-check-label" for="keep_audio">Keep original audio (needed for retry)</label></div>
+</div>
+<button class="btn btn-primary mt-3" id="saveSettings">Save settings</button>
+<div class="card p-4 mt-3">
+  <h2 class="h5">Delete my data</h2>
+  <p>Removes all history, uploads and generated audio. Dataset recordings are deleted separately on the <a href="/dataset">My dataset</a> page.</p>
+  <button class="btn btn-outline-danger" id="deleteAll">Delete all history and audio</button>
+</div>
+{% endblock %}
+{% block script %}<script src="/static/js/settings.js"></script>{% endblock %}
